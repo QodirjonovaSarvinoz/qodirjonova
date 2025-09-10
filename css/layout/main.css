@@ -1,0 +1,386 @@
+.hero {
+    padding-top: 80px;
+    display: flex;
+}
+
+.hero-info h1 {
+    font-family: Sharp Sans No1;
+    font-weight: 770;
+    font-size: 76px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding-top: 110px;
+}
+
+.hero-info span {
+    font-family: Sharp Sans No1;
+    font-weight: 770;
+    font-size: 76px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #5FB848;
+}
+
+.hero-info p {
+    font-family: Sharp Sans No1;
+    font-size: 20px;
+    line-height: 34px;
+    letter-spacing: 0%;
+    color: #181D19;
+    padding-top: 30px;
+}
+
+.hero-info h5 {
+    font-family: Sofia Pro;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: white;
+    background-color: #2C9553;
+    width: 200px;
+    height: 64px;
+    opacity: 1;
+    border-radius: 50px;
+    padding-top: 18px;
+    margin-top: 50px;
+}
+
+.common-img {
+    max-width: 750px;
+}
+
+
+@media (max-width:1190px) {
+    .hero {
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .hero-info h1 {
+        font-size: 50px;
+        padding-top: 90px;
+    }
+
+    .hero-info span {
+        font-size: 50px;
+    }
+
+    .common-img {
+        width: 100%;
+    }
+
+    .hero-info {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.about-info h2 {
+    font-family: Sharp Sans No1;
+    font-weight: 770;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #151414;
+}
+
+.about-info p {
+    font-family: Sharp Sans No1;
+    font-weight: 750;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #3B433E;
+    padding-bottom: 62px;
+}
+
+.about-card {
+    width: 270px;
+    height: 245px;
+    opacity: 1;
+}
+
+.about-card h4 {
+    font-family: Sharp Sans No1;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.about-card p {
+    font-family: Sharp Sans No1;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.about-card img {
+    padding-left: 85px;
+}
+
+@media (max-width:1190px) {
+    .about-info h2 {
+        font-size: 32px;
+    }
+
+    .about-info p {
+        font-size: 20px;
+    }
+}
+
+.about-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width:845px) {
+    .about-cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+.statistics-card {
+    width: 135px;
+    height: 100px;
+}
+
+.statistics-card h2 {
+    font-family: Sharp Sans No1;
+    font-weight: 780;
+    font-size: 44px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.statistics-card p {
+    color: #545454;
+    font-family: Sharp Sans No1;
+    font-weight: 760;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.statistics-cards {
+    display: flex;
+    justify-content: space-around;
+}
+
+@media (max-width:845px) {
+    .statistics-cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+.check {
+    display: flex;
+    gap: 17px;
+    padding-top: 30px;
+}
+
+.check p {
+    font-family: Sharp Sans No1;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #181D19;
+    margin-top: -30px;
+}
+
+@media (max-width:845px) {
+    .salads {
+        margin-top: 160px;
+    }
+}
+
+.salad {
+    margin-left: -60px;
+}
+
+#clients {
+    padding-top: 120px;
+}
+
+.happy-clients h3 {
+    font-family: Sharp Sans No1;
+    font-weight: 770;
+    font-size: 54px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.avatar {
+    display: flex;
+}
+
+.name {
+    padding-top: 23px;
+    padding-left: 30px;
+}
+
+.name h5 {
+    font-family: Sharp Sans No1;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #333333;
+}
+
+.name p {
+    font-family: Sharp Sans No1;
+    font-size: 14px;
+    line-height: 100%;
+    color: #888A9A;
+    padding-top: 5px;
+}
+
+.avatar-card-p {
+    font-family: Sharp Sans No1;
+    font-size: 18px;
+    line-height: 30px;
+    letter-spacing: 0%;
+    color: #181D19;
+    padding-top: 32px;
+}
+
+.avatar-card {
+    width: 500px;
+    height: 300px;
+    opacity: 1;
+    border-radius: 8px;
+    border-width: 2px;
+    padding: 30px;
+    margin-top: 40px;
+    background-color: white;
+
+}
+
+.avatar-card:hover {
+    box-shadow: 3px 15px 35px 0px #0b0c110f;
+}
+
+.happy-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width:1070px) {
+    .happy-cards {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+#clients {
+    background-color: #f5f5f5;
+    padding-bottom: 50px;
+}
+
+.btn h4 {
+    width: 84px;
+    height: 32px;
+    opacity: 1;
+    width: 210px;
+    height: 64px;
+    opacity: 1;
+    border-radius: 50px;
+    background-color: #2C9553;
+    color: white;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 18px;
+    margin-top: 120px;
+}
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    margin-bottom: 80px;
+}
+
+.input {
+    display: flex;
+    gap: 40px;
+}
+
+.subscribe h4 {
+    font-family: Sharp Sans No1;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #151414;
+}
+
+.subscribe p {
+    font-family: Sharp Sans No1;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #3B433E;
+    padding-bottom: 50px;
+}
+
+.input input {
+    width: 330px;
+    height: 50px;
+    opacity: 1;
+    border-radius: 165px;
+    border: none;
+    background-color: #F5F5F5;
+    padding-left: 30px;
+}
+
+
+.input h5 {
+    font-family: Sofia Pro;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    width: 170px;
+    height: 50px;
+    opacity: 1;
+    border-radius: 50px;
+    background-color: #2C9553;
+    color: white;
+    padding-top: 15px;
+    margin-left: -30px;
+}
+
+.subscribe {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+
+@media (max-width:595px) {
+    .input {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
